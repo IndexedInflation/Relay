@@ -1,16 +1,44 @@
-# Relay
+<p align="center">
+  <img src="client/public/favicon.svg" width="88" height="88" alt="Relay logo">
+</p>
 
-**Early beta · v0.1.0-beta.1 · Under active development**
+<h1 align="center">Relay</h1>
 
-Relay puts several AI providers behind one local address. Compare free allowances and model scores, connect only the services you choose, then use them from a compatible coding app. If a provider hits a limit, Relay can try another enabled provider.
+<p align="center">
+  <strong>Find a free AI model. Connect it once. Keep coding.</strong><br>
+  Compare free AI plans, track your limits and switch providers from one local app.
+</p>
 
-This is an independent community project based on [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi). The first release is **source code**. There is no official signed installer yet. Expect rough edges, especially as providers change their plans.
+<p align="center">
+  <a href="#getting-started"><strong>Get started</strong></a> &nbsp; · &nbsp;
+  <a href="RELAY.md">User guide</a> &nbsp; · &nbsp;
+  <a href="https://github.com/IndexedInflation/Relay/releases">Releases</a> &nbsp; · &nbsp;
+  <a href="SECURITY.md">Privacy</a> &nbsp; · &nbsp;
+  <a href="CONTRIBUTING.md">Contribute</a>
+</p>
 
-[Getting started](#getting-started) · [User guide](RELAY.md) · [Privacy](SECURITY.md) · [First pull request](CONTRIBUTING.md) · [Changes](CHANGELOG.md)
+<p align="center"><strong>Early beta</strong> &nbsp; · &nbsp; <strong>40+</strong> free-tier providers &nbsp; · &nbsp; <strong>600+</strong> free model listings &nbsp; · &nbsp; <a href="LICENSE">MIT license</a></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/providers-dark.png">
+  <img src="docs/images/providers-light.png" width="100%" alt="Relay’s Providers screen compares signup requirements, free allowances and suggested models.">
+</picture>
+
+## How Relay works
+
+| What you want to do | How Relay helps |
+| --- | --- |
+| **Compare before signing up** | See which providers work without an account. Sort the rest by intelligence, speed or free usage. |
+| **Connect once** | Give your coding app one local address. When a provider hits a limit, Relay can try another one you enabled. |
+| **Track your usage** | See which model answered, what you used and how much of each allowance may remain. |
+
+**Where the numbers come from.** On 12 December 2026, a fresh install found 642 active listings matching Relay’s free model checks across 42 providers. Of those, 271 advertised tool support. Each provider and model combination counts once. Some models appear at several providers. Availability, limits and eligibility can change.
 
 ## Getting started
 
-The easiest way to try Relay is in a browser on your own computer. Use [Node.js 24](https://nodejs.org/) with npm 11. On Windows, use a terminal that supports Node. You can also use **Code → Download ZIP**, unzip it and open a terminal in the folder containing `package.json`. Skip the first two commands if you used the ZIP.
+Relay is **under active development**. This early beta ships as source code. There’s no signed installer yet.
+
+Install [Node.js 24](https://nodejs.org/) with npm 11. Open a terminal and run the commands below. Prefer to [download the ZIP](https://github.com/IndexedInflation/Relay/archive/refs/heads/main.zip)? Unzip it, open a terminal in the folder containing `package.json` and start at `npm ci`.
 
 ```sh
 git clone https://github.com/IndexedInflation/Relay.git
