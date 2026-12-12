@@ -1,0 +1,15 @@
+services:
+  relay:
+    build: .
+    environment:
+      NODE_ENV: production
+      HOST: 0.0.0.0
+      PORT: 3001
+      ENCRYPTION_KEY: ${ENCRYPTION_KEY:?Set a private 64-character hex key for Docker}
+      FREELLMAPI_HOST_BIND: 127.0.0.1
+    ports:
+      - "127.0.0.1:${PORT:-3001}:3001"
+    volumes:
+      - relay-data:/app/server/data
+volumes:
+  relay-data:
