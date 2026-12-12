@@ -17,7 +17,7 @@
   <a href="CONTRIBUTING.md">Contribute</a>
 </p>
 
-<p align="center"><strong>Early beta</strong> &nbsp; · &nbsp; <strong>40+</strong> free-tier providers &nbsp; · &nbsp; <strong>600+</strong> free model listings &nbsp; · &nbsp; <a href="LICENSE">MIT license</a></p>
+<p align="center"><strong>Early beta</strong> &nbsp; · &nbsp; <strong>1,000+</strong> model listings across <strong>55</strong> providers &nbsp; · &nbsp; <strong>800+</strong> match free-tier checks &nbsp; · &nbsp; <a href="LICENSE">MIT license</a></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/providers-dark.png">
@@ -32,7 +32,7 @@
 | **Connect once** | Give your coding app one local address. When a provider hits a limit, Relay can try another one you enabled. |
 | **Track your usage** | See which model answered, what you used and how much of each allowance may remain. |
 
-**Where the numbers come from.** On 12 December 2026, a fresh install found 642 active listings matching Relay’s free model checks across 42 providers. Of those, 271 advertised tool support. Each provider and model combination counts once. Some models appear at several providers. Availability, limits and eligibility can change.
+**Where the numbers come from.** On 13 December 2026, Relay’s catalog had 1,018 active listings across 55 providers. Of those, 819 listings across 46 providers matched Relay’s automatic free-tier checks, including 311 with tool support. These checks use published model information. Your account may have different limits or access. Each provider and model combination counts once. Some models appear at several providers. Availability, limits and eligibility can change.
 
 ## Getting started
 
